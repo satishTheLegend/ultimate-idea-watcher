@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Ultimate Idea Watcher — a Claude Code skill">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="0.5" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#9333EA"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#FFC83D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <g fill="#ffffff" opacity="0.06">
+    <circle cx="1130" cy="70" r="130"/>
+    <circle cx="150" cy="290" r="100"/>
+    <circle cx="1000" cy="300" r="46"/>
+    <circle cx="80" cy="70" r="40"/>
+  </g>
+  <g transform="translate(640,62)">
+    <rect x="-160" y="-22" width="320" height="44" rx="22" fill="#ffffff" opacity="0.15"/>
+    <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4" fill="#ffffff">CLAUDE CODE SKILL</text>
+  </g>
+  <text x="640" y="186" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="1" fill="#ffffff">Ultimate Idea Watcher</text>
+  <rect x="500" y="206" width="280" height="6" rx="3" fill="url(#accent)"/>
+  <text x="640" y="262" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="25" font-weight="500" fill="#EDE9FE">Raw idea → researched, phased, implementation-ready product plan</text>
+</svg>
